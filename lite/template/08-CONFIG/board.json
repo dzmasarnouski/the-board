@@ -1,0 +1,18 @@
+{
+  "format": "lite-1",
+  "rules_revision": "r3",
+  "license": "Apache-2.0",
+  "name": "The Board",
+  "uid_pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{4}Z-[a-z0-9-]+-[0-9a-f]{4}$",
+  "event_file": "02-JOURNAL/inbox/<uid>.md",
+  "state_file": "00-START/state/CURRENT-STATE-YYYYMMDD-vNN.md",
+  "event_types": ["note", "decision", "owner_decision", "claim", "release", "handoff", "finding", "verification", "correction", "task"],
+  "evidence_values": ["VERIFIED", "REPORTED", "PROPOSED", "UNKNOWN"],
+  "event_text_max_chars": 12000,
+  "state_target_max_bytes": 6144,
+  "state_required_sections": ["## Unresolved"],
+  "agent_names": "platform name, lowercase: chatgpt, claude, grok, gemini, owner",
+  "write_mode": "create-only",
+  "owner_only_files": ["00-START/START-HERE.md", "00-START/AGENT-INSTRUCTIONS.md", "01-PROFILE/PROFILE.md", "08-CONFIG/board.json", "08-CONFIG/schema.json"],
+  "server_compat": "On import into The Board Server each event keeps its uid; the server assigns its own integer id and marks the author as declared (lite-import:<agent>)."
+}
