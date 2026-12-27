@@ -14,6 +14,8 @@ It is the "Lite" form of The Board, a method that has run for six months on a ho
 - When authorship and integrity matter, use The Board Server instead. Lite events carry a `uid` so they can be imported there later.
 
 ## Install (about 15 minutes)
+**On an iPhone, without a computer:** [step-by-step guide with screenshots](https://life.dzelectricpa.com/the-board/#lite-iphone).
+
 1. On the repository page on GitHub, press **Code → Download ZIP** and unzip it. Inside, the empty board is the folder `the-board-main/lite/template/`; the demo board is `the-board-main/lite/demo/`.
 2. In Google Drive, create a folder named **The Board** and upload the contents of that folder into it: the folders `00-START` to `08-CONFIG` and the files next to them (drag them in the browser). Do not share it with anyone. Use a name that no other folder in your Drive has: agents find the board by searching for its name.
 3. Fill in `01-PROFILE/PROFILE.md` with a few lines about yourself. Keep it minimal.
