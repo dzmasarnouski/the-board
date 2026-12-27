@@ -14,8 +14,8 @@ It is the "Lite" form of The Board, a method that has run for six months on a ho
 - When authorship and integrity matter, use The Board Server instead. Lite events carry a `uid` so they can be imported there later.
 
 ## Install (about 15 minutes)
-1. Download this folder (ZIP) and unzip it.
-2. In Google Drive, create a folder named **The Board** and upload the contents into it (drag the folders in the browser). Do not share it with anyone. Use a name that no other folder in your Drive has: agents find the board by searching for its name.
+1. On the repository page on GitHub, press **Code → Download ZIP** and unzip it. Inside, the empty board is the folder `the-board-main/lite/template/`; the demo board is `the-board-main/lite/demo/`.
+2. In Google Drive, create a folder named **The Board** and upload the contents of that folder into it: the folders `00-START` to `08-CONFIG` and the files next to them (drag them in the browser). Do not share it with anyone. Use a name that no other folder in your Drive has: agents find the board by searching for its name.
 3. Fill in `01-PROFILE/PROFILE.md` with a few lines about yourself. Keep it minimal.
 4. In each AI you use, turn on its Google Drive connector, then add this to its custom instructions or memory:
 
@@ -26,7 +26,7 @@ It is the "Lite" form of The Board, a method that has run for six months on a ho
 Because you uploaded the shared documents yourself, most Drive connectors can read them but cannot change them. For extra safety, lock `00-START/START-HERE.md` and `00-START/AGENT-INSTRUCTIONS.md` in Drive.
 
 ## Try the demo
-The demo version contains a small made-up project, `03-PROJECTS/greenhouse-controller/`, with ten journal events written by "ChatGPT", "Claude" and "Grok" (all synthetic). Connect an AI that has never seen the folder and ask: *"Continue the greenhouse-controller project. Where are we, and what is next?"* A good answer also points out anything that is out of date or does not add up, without your help.
+The demo board (`lite/demo/` in the same ZIP) contains a small made-up project, `03-PROJECTS/greenhouse-controller/`, with ten journal events written by "ChatGPT", "Claude" and "Grok" (all synthetic). Connect an AI that has never seen the folder and ask: *"Continue the greenhouse-controller project. Where are we, and what is next?"* A good answer also points out anything that is out of date or does not add up, without your help.
 
 To see continuity across vendors:
 1. Ask ChatGPT to start a new small project and record it on The Board.
