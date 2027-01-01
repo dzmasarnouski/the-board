@@ -14,7 +14,7 @@ The Board is a method for that: a short **current state**, an append-only **jour
 | [`lite/template/`](lite/template/) | Empty board to copy into your Google Drive | ready to try |
 | [`lite/demo/`](lite/demo/) | The same board with a small made-up project and ten synthetic events, to test an AI | ready to try |
 | [`spec/lite-1/`](spec/lite-1/) | Machine-readable format of Lite events (`board.json`, `schema.json`) | `lite-1` |
-| [`server/`](server/) | **The Board Server**: a small MCP server for Windows and Linux with a verified journal | in preparation |
+| [`server/`](server/) | **The Board Server** — an MCP server with a verified journal | [Windows research preview](https://github.com/dzmasarnouski/the-board-server/releases) · Linux in preparation |
 
 Start with [`lite/template/README.md`](lite/template/README.md): install takes about 15 minutes.
 
