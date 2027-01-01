@@ -14,7 +14,7 @@ The Board — метод для этого: короткое **текущее с
 | [`lite/template/`](lite/template/) | Пустая доска, чтобы скопировать к себе в Google Drive | можно пробовать |
 | [`lite/demo/`](lite/demo/) | Та же доска с маленьким вымышленным проектом и десятью тестовыми событиями, чтобы проверить ИИ | можно пробовать |
 | [`spec/lite-1/`](spec/lite-1/) | Формат событий Lite для машин (`board.json`, `schema.json`) | `lite-1` |
-| [`server/`](server/) | **The Board Server**: небольшой MCP-сервер для Windows и Linux с проверяемым журналом | готовится |
+| [`server/`](server/) | **The Board Server** — MCP-сервер с проверяемым журналом | [Предварительная версия для Windows](https://life.dzelectricpa.com/ru/the-board/#server-windows) · версия для Linux готовится |
 
 Начните с [`lite/template/README.md`](lite/template/README.md) (пока на английском): установка занимает около 15 минут.
 
